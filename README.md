@@ -1,39 +1,43 @@
 # Ved Prakash Mishra
 
-**iOS Engineer | Swift · SwiftUI · UIKit**
+**iOS Software Engineer | Swift · SwiftUI · UIKit**
 
-I build maintainable iOS applications with a focus on architecture, reliable data flows, performance, and thoughtful user experiences.
+I have 2.5 years of professional experience contributing to native iOS applications, with a focus on maintainable architecture, reliable data flows, performance, and thoughtful user experiences.
 
-## Tech Stack
+[LinkedIn](https://www.linkedin.com/in/mishra-ved-prakash/) · [Portfolio source](https://github.com/vedu-7488/myFolio-Latest)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=swift,apple,xcode,firebase,git,github" alt="Swift, Apple, Xcode, Firebase, Git, and GitHub" />
-</p>
+## Professional experience
 
-**Core areas:** MVVM · Dependency Injection · Core Data · REST APIs · GraphQL · Combine · Swift Concurrency · async/await · GCD
+Contributed to **Samsung Health** as part of the Tech Mahindra client project, working on health-tracking features across Heart Rate, Sleep, Steps, Blood Oxygen, and Daily Activity.
 
-## Featured Project
+[Samsung Health on the App Store](https://apps.apple.com/in/app/samsung-health/id1224541484) — employer/client-owned application; my work was a team contribution.
 
-### [MindVault — SwiftUI](https://github.com/vedu-7488/MindVault-SwiftUI)
+## Featured projects
 
-A privacy-first, offline-oriented journaling app built with SwiftUI.
+| Project | Focus | Status |
+| --- | --- | --- |
+| [MindVault — SwiftUI](https://github.com/vedu-7488/MindVault-SwiftUI) | Offline journaling, MVVM, dependency injection, Core Data, local authentication | Personal project; testing and security hardening planned |
+| [BreatheOS](https://github.com/vedu-7488/BreatheOS) | AI voice-agent proof of concept | Experimental / in development |
+| [FitnessApp](https://github.com/vedu-7488/FitnessApp) | Fitness-oriented mobile application | Early-stage project |
 
-- MVVM-oriented architecture and dependency injection
-- Core Data persistence
-- Passcode and biometric protection
-- Search, calendar, themes, onboarding, and local notifications
+## Core engineering skills
 
-## GitHub
+- **Native iOS:** Swift, SwiftUI, UIKit, Combine, Core Data
+- **Architecture:** MVVM, MVC, VIPER, dependency injection, modular architecture
+- **Concurrency:** async/await, GCD, Swift Concurrency
+- **Networking:** REST, GraphQL, WebSockets, Firebase
+- **Quality:** unit testing, debugging, performance profiling, Apple HIG
 
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=vedu-7488&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&theme=default" alt="GitHub statistics for vedu-7488" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedu-7488&layout=compact&hide_border=true&theme=default&hide=html,css" alt="Most used languages on public repositories" />
-</p>
+## Currently expanding
 
-## Portfolio
+Applied AI development, on-device intelligence, Python APIs, and cloud deployment.
 
-[Portfolio website](https://vedu-7488.github.io/myFolio-Latest/)
+## Learning & experiments
+
+[Swift 6 study material](https://github.com/vedu-7488/Mastering-Swift-6-Seventh-Edition) · [All repositories](https://github.com/vedu-7488?tab=repositories)
+
+Earlier learning projects and experiments remain available in the repository history.
 
 ---
 
-*Focused on clear code, deliberate engineering trade-offs, and continuous improvement.*
+Open to iOS Developer and Mobile Software Engineer opportunities. [Connect on LinkedIn](https://www.linkedin.com/in/mishra-ved-prakash/).
